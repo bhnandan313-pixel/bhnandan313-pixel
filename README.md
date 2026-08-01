@@ -18,10 +18,23 @@ Working on retrieval systems, local LLM tooling, and things that don't need a cl
 
 ## Stats
 
+
+## Stack
+
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhnandan313-pixel&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=8b8b8b" height="165" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhnandan313-pixel&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9" height="165" alt="top langs" />
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/ChromaDB-1a1a1a?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Ollama-1a1a1a?style=flat-square" alt="Ollama" />
+  <img src="https://img.shields.io/badge/BM25-1a1a1a?style=flat-square" alt="BM25" />
+</p>
+
 
 ## Notes
 
