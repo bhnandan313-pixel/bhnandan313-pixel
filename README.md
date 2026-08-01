@@ -1,45 +1,137 @@
-# Nandan
+<!-- ========================================= -->
+<!--        CYBERPUNK GITHUB PROFILE           -->
+<!-- ========================================= -->
 
-CSE student. Bengaluru.
+<div align="center">
 
-Working on retrieval systems, local LLM tooling, and things that don't need a cloud API to run.
+# 😎 Nandan B H
 
-## Stack
+### AI & Data Science Engineer • Full Stack Developer • AI Builder
 
-`Python` `Flask` `JavaScript` `HTML/CSS` `Bootstrap`
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+Cyber+Lab;Building+AI+Powered+Applications;Full+Stack+Developer;Always+Learning+Always+Building" />
 
-`ChromaDB` `BM25` `Ollama`
+<br>
 
-## Focus
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:00e5ff,100:ff00ff&height=220&section=header&text=SYSTEM%20ONLINE&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-- Hybrid retrieval (semantic + lexical) over document sets
-- Local-first LLM integration, no external inference dependency
-- Freelance work on RAG systems
-
-## Stats
-
-
-## Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-000000?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/ChromaDB-1a1a1a?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/Ollama-1a1a1a?style=flat-square" alt="Ollama" />
-  <img src="https://img.shields.io/badge/BM25-1a1a1a?style=flat-square" alt="BM25" />
-</p>
-
-
-## Notes
-
-Repos here are mostly functional, not decorative. Read the code if you want the pitch.
+</div>
 
 ---
 
-`nandan[dot]dev` · Bengaluru, IN
+# 💻 SYSTEM STATUS
+
+```yaml
+NAME: Nandan B H
+ROLE: AI Engineer
+STATUS: Online
+LOCATION: India
+FOCUS:
+  - Artificial Intelligence
+  - Full Stack Development
+  - Machine Learning
+  - UI/UX
+MISSION:
+  Build software that solves real-world problems.
+```
+
+---
+
+# 💻 TECH ARSENAL
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,react,nodejs,express,mysql,git,github,vscode,tailwind,bootstrap,figma,linux&perline=9"/>
+
+</p>
+
+---
+
+# ⚙️ CURRENT OBJECTIVES
+
+```diff
++ Build AI SaaS Products
+
++ Learn Advanced Backend
+
++ Master React Ecosystem
+
++ Build Open Source Projects
+
++ Create Production AI Systems
+```
+
+---
+
+# 📊 GITHUB ANALYTICS
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bhnandan313-pixel&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com?user=bhnandan313-pixel&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 LANGUAGE MATRIX
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhnandan313-pixel&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🛰 CONTRIBUTION GRID
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhnandan313-pixel&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🚀 CURRENT PROJECTS
+
+⚡ AI Applications
+
+⚡ Full Stack Websites
+
+⚡ Computer Vision
+
+⚡ Automation Tools
+
+⚡ Machine Learning
+
+---
+
+# 🌐 CONNECT
+
+<p align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-FF006E?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+## ⚡ "Code. Build. Iterate. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00ff,50:00f5ff,100:0f172a&height=140&section=footer"/>
+
+</div>
