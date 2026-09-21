@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# 😎 Nandan B H
+#  Nandan B H
 
 ### AI & Data Science Engineer • Full Stack Developer • AI Builder
 
