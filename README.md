@@ -1,137 +1,82 @@
-<!-- ========================================= -->
-<!--        CYBERPUNK GITHUB PROFILE           -->
-<!-- ========================================= -->
-
 <div align="center">
 
-#  Nandan B H
+# Hi, I'm Nandan B H 👋
 
-### AI & Data Science Engineer • Full Stack Developer • AI Builder
+### Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+Cyber+Lab;Building+AI+Powered+Applications;Full+Stack+Developer;Always+Learning+Always+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=58a6ff&center=true&vCenter=true&width=720&lines=Building+full-stack+products+end+to+end;Shipping+AI-powered+apps+and+tools;Always+learning%2C+always+building" alt="Typing SVG" />
 
-<br>
+<p>
+  I build full-stack web apps, AI tools, and desktop/mobile products — from the
+  database and backend APIs to the interface people actually use.
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:00e5ff,100:ff00ff&height=220&section=header&text=SYSTEM%20ONLINE&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+<a href="https://github.com/bhnandan313-pixel">
+  <img src="https://img.shields.io/badge/GitHub-bhnandan313--pixel-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
 ---
 
-# 💻 SYSTEM STATUS
+## 🛠️ Tech Stack
 
-```yaml
-NAME: Nandan B H
-ROLE: AI Engineer
-STATUS: Online
-LOCATION: India
-FOCUS:
-  - Artificial Intelligence
-  - Full Stack Development
-  - Machine Learning
-  - UI/UX
-MISSION:
-  Build software that solves real-world problems.
-```
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,kotlin,rust,react,nodejs,express,spring,flask,docker,mysql,tailwind,bootstrap,git,github,vscode,linux&perline=11" alt="Tech stack icons" />
 
-# 💻 TECH ARSENAL
+</div>
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,react,nodejs,express,mysql,git,github,vscode,tailwind,bootstrap,figma,linux&perline=9"/>
-
+  <strong>Languages:</strong> JavaScript · TypeScript · Python · Java · Kotlin · Rust &nbsp;|&nbsp;
+  <strong>Frontend:</strong> React · Tailwind CSS · Bootstrap &nbsp;|&nbsp;
+  <strong>Backend:</strong> Node.js · Express · Spring Boot · Flask &nbsp;|&nbsp;
+  <strong>Tools:</strong> Docker · MySQL · Git · GitHub
 </p>
 
 ---
 
-# ⚙️ CURRENT OBJECTIVES
+## 🚀 Featured Projects
 
-```diff
-+ Build AI SaaS Products
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Colab_Notebooks](https://github.com/bhnandan313-pixel/Colab_Notebooks)** | Run Qwen vision & LLM models on Google Colab GPUs (G4/H100/A100/L4) with an OpenAI-compatible API, Web Chat UI & HTTPS tunnel — turnkey Jupyter notebooks. | Jupyter · Python · AI |
+| **[Py2Java_2.0](https://github.com/bhnandan313-pixel/Py2Java_2.0)** | Cloud IDE v2 — run Python & Java in isolated Docker containers straight from the browser, with a Spring Boot backend and Python-to-Java converter. | Java · Spring Boot · Docker |
+| **[Szam](https://github.com/bhnandan313-pixel/Szam)** | AI website builder with multiple agents — planner, coder, reviewer & tester — with React + Flask and a Docker sandbox preview. | Python · React · Flask · Docker |
+| **[task_manager-](https://github.com/bhnandan313-pixel/task_manager-)** | **Orbit** — a full-stack task & habit tracker with a Node/Express backend and a frontend for tasks and daily habits. | JavaScript · Node.js · Express |
+| **[Assay](https://github.com/bhnandan313-pixel/Assay)** | Independent behavioral verification runtime for agent-written code — records real HTTP traffic, replays it dynamically, diffs structural JSON, and generates cryptographically signed test evidence. | Python |
+| **[farmer-motion-gallery](https://github.com/bhnandan313-pixel/farmer-motion-gallery)** | **Farm & Frame** — a motion-filled farmer photo gallery where anyone can plant their own photos by dropping, pasting, snapping, or sharing a URL. | HTML · CSS · JavaScript · GSAP |
 
-+ Learn Advanced Backend
-
-+ Master React Ecosystem
-
-+ Build Open Source Projects
-
-+ Create Production AI Systems
-```
-
----
-
-# 📊 GITHUB ANALYTICS
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bhnandan313-pixel&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com?user=bhnandan313-pixel&theme=tokyonight&hide_border=true"/>
-
-</p>
+> More projects — including **[Mika](https://github.com/bhnandan313-pixel/Mika)** (on-device AI agent for Android), **[mobile_clinic](https://github.com/bhnandan313-pixel/mobile_clinic)** (rural clinic route planner), and **[Verde](https://github.com/bhnandan313-pixel/Verde)** (AI spec-intelligence for dairy packaging) — are on my [GitHub profile](https://github.com/bhnandan313-pixel?tab=repositories).
 
 ---
 
-# 📈 LANGUAGE MATRIX
+## 🎯 Currently Learning & Goals
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhnandan313-pixel&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🛰 CONTRIBUTION GRID
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhnandan313-pixel&theme=tokyo-night&hide_border=true"/>
-
-</p>
+- [ ] Go deeper on advanced backends — Spring Boot and Node.js architecture at production scale
+- [ ] Build production AI systems: agents, evals, and reliable LLM-powered features
+- [ ] Master the modern React ecosystem
+- [ ] Ship more open-source projects and contribute to existing ones
+- [ ] Keep turning ideas into working products — web, desktop, and mobile
 
 ---
 
-# 🚀 CURRENT PROJECTS
+## 📊 GitHub Stats
 
-⚡ AI Applications
+<div align="center">
 
-⚡ Full Stack Websites
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bhnandan313-pixel&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats" />
 
-⚡ Computer Vision
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com?user=bhnandan313-pixel&theme=dark&hide_border=true" alt="GitHub streak" />
 
-⚡ Automation Tools
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhnandan313-pixel&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
 
-⚡ Machine Learning
-
----
-
-# 🌐 CONNECT
-
-<p align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-FF006E?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
+</div>
 
 ---
 
 <div align="center">
 
-## ⚡ "Code. Build. Iterate. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00ff,50:00f5ff,100:0f172a&height=140&section=footer"/>
+*Code. Build. Iterate. Repeat.*
 
 </div>
